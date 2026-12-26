@@ -1,4 +1,4 @@
-// Name: Perry Lawrence Boateng Adarkwah | Student ID: 22457298 | Question 2
+
 public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
 
